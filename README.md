@@ -2,6 +2,14 @@
 
 A markdown editor with a live preview.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Side-by-side editor and rendered preview
